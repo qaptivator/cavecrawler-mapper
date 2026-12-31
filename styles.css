@@ -25,6 +25,17 @@
 	background-color: #0a0a0a;
 }
 
+body a {
+	color: rgb(40, 89, 235);
+	text-underline-offset: 3px;
+	text-shadow: 0 0 6px rgba(8, 66, 242, 0.55);
+}
+
+body a:hover {
+	color: #4775ff;
+	text-shadow: 0 0 9px rgba(8, 66, 242, 0.85);
+}
+
 /* Example Seasonal Theme (Green Forest Override) */
 /*body.seasonal-theme {
 	--bg-main: #0f1a14;
@@ -35,7 +46,8 @@
 	--border: rgba(134, 239, 172, 0.2);
 }*/
 
-body.seasonal-theme {
+/* Autumn / Spooky Theme for October */
+/*body.seasonal-theme {
 	--bg-main: #12100e;
 	--bg-card: #1a1512;
 	--bg-button: #261f1a;
@@ -69,6 +81,53 @@ body.seasonal-theme a:hover {
 body.seasonal-theme .btn-control:hover:not(:disabled) {
 	background-color: #332820;
 	border-color: rgba(247, 127, 0, 0.5);
+	color: var(--text-contrast);
+}*/
+
+/* Festive / Christmas Theme for December */
+body.seasonal-theme {
+	--bg-main: #151c19;
+	--bg-card: #1d2923;
+	--bg-button: #29382f;
+
+	--text-main: #f5f3e9;
+	--text-sub: #b0c2b4;
+
+	--text-contrast: #e8bd70;
+	--text-contrast-hover: #ffda91;
+
+	--border: rgba(208, 180, 120, 0.2);
+}
+
+#container.seasonal-theme {
+	--bg-main: #101713;
+	--bg-card: #19231d;
+	--bg-button: #24342a;
+
+	--text-main: #fffaf0;
+	--text-sub: #b8c7b9;
+
+	--text-contrast: #edc477;
+	--text-contrast-hover: #ffdf9e;
+
+	--border: rgba(208, 180, 120, 0.3);
+
+	background-image: url('assets/bg-festive.webp');
+}
+
+body.seasonal-theme a {
+	color: var(--text-contrast);
+	text-underline-offset: 3px;
+	text-decoration-color: rgba(232, 189, 112, 0.45);
+}
+
+body.seasonal-theme a:hover {
+	color: var(--text-contrast-hover);
+}
+
+body.seasonal-theme .btn-control:hover:not(:disabled) {
+	background-color: #35483a;
+	border-color: rgba(232, 189, 112, 0.5);
 	color: var(--text-contrast);
 }
 
@@ -124,6 +183,7 @@ a {
 	color: var(--text-main);
 	text-decoration: underline;
 	text-underline-offset: 2px;
+	transition: color 200ms ease, text-shadow 200ms ease;
 }
 
 .btn-control {
