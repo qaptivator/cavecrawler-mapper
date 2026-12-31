@@ -142,6 +142,59 @@ body.cyberpunk-theme {
 }
 */
 
+/* Falling Snow Effect */
+/* Seasonal Snowfall */
+body.seasonal-theme {
+	position: relative;
+	isolation: isolate;
+}
+
+body.seasonal-theme::before,
+body.seasonal-theme::after {
+	content: '';
+	position: fixed;
+	inset: -100% 0 0;
+	pointer-events: none;
+	z-index: 9999;
+	background-repeat: repeat;
+}
+
+body.seasonal-theme::before {
+	background-image: radial-gradient(
+			2px 2px at 40px 60px,
+			white 50%,
+			transparent 100%
+		),
+		radial-gradient(2px 2px at 120px 150px, white 50%, transparent 100%),
+		radial-gradient(3px 3px at 200px 250px, white 50%, transparent 100%),
+		radial-gradient(2px 2px at 300px 100px, white 50%, transparent 100%);
+	background-size: 350px 350px;
+	animation: snowfall 12s linear infinite;
+	opacity: 0.55;
+}
+
+body.seasonal-theme::after {
+	background-image: radial-gradient(
+			1px 1px at 80px 120px,
+			white 50%,
+			transparent 100%
+		),
+		radial-gradient(2px 2px at 180px 220px, white 50%, transparent 100%),
+		radial-gradient(1px 1px at 280px 50px, white 50%, transparent 100%);
+	background-size: 250px 250px;
+	animation: snowfall 20s linear infinite;
+	opacity: 0.3;
+}
+
+@keyframes snowfall {
+	from {
+		transform: translateY(0);
+	}
+	to {
+		transform: translateY(100%);
+	}
+}
+
 /* ==========================================================================
    CORE UTILITY STYLES
    ========================================================================== */
