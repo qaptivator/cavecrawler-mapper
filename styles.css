@@ -25,13 +25,13 @@
 	background-color: #0a0a0a;
 }
 
-body a {
+body:not(.seasonal-theme) a {
 	color: rgb(40, 89, 235);
 	text-underline-offset: 3px;
 	text-shadow: 0 0 6px rgba(8, 66, 242, 0.55);
 }
 
-body a:hover {
+body:not(.seasonal-theme) a:hover {
 	color: #4775ff;
 	text-shadow: 0 0 9px rgba(8, 66, 242, 0.85);
 }
